@@ -2984,7 +2984,7 @@ do
 			titleLabel.TextSize = 13
 			titleLabel.TextColor3 = PURE_WHITE
 			titleLabel.TextXAlignment = Enum.TextXAlignment.Left
-			titleLabel.Text = tostring(title or "Grimera 918XXK")
+			titleLabel.Text = tostring(title or "Grimera918XXK")
 			titleLabel.LayoutOrder = 1
 			titleLabel.Parent = card
 
